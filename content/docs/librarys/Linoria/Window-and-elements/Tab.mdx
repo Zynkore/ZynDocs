@@ -1,43 +1,25 @@
 ---
 title: Tab
+description: Creates a tab inside the Window.
 ---
 
-## Create tab
-```luau
-local Tab = Window:AddTab("Tab") -- string, not table
+## Creation
+```lua
+local MainTab = Window:AddTab("Main")
 ```
 
+> **Note:** Only accepts **1 argument** (string). Does not support a table.
 ## Methods
-### Set name
-```luau
-Tab:SetName("New tab name") -- string
-```
-### Show tab
-```luau
-Tab:ShowTab()
-```
-
-### Hide tab
-```luau
-Tab:HideTab()
-```
-
-### Set layout order
-```luau
-Tab:SetLayoutOrder(1)
-```
-
-### Get sides
-```luau
-Tab:GetSides() -- returns {Left = ..., Right = ...}
-```
-
-### Updating warning box
-```luau
+```lua
+MainTab:ShowTab()
+MainTab:HideTab()
+MainTab:SetName("New Name")
+MainTab:SetLayoutOrder(1)
+MainTab:GetSides() -- { Left = ..., Right = ... }
 MainTab:UpdateWarningBox({
 	Visible = true,
 	Title = "WARNING",
-	Text = "Text here",
+	Text = "Warning text",
 	Bottom = false,
 	IsNormal = false,
 	LockSize = false,
