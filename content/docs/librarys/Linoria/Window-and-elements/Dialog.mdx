@@ -1,0 +1,42 @@
+---
+title: Dialog
+description: Modal dialog with buttons.
+---
+
+## Creation
+```lua
+local MyDialog = Window:AddDialog("MyDialog", {
+	Title = "Confirmation",
+	Description = "Are you sure?",
+	OutsideClickDismiss = true,
+	AutoDismiss = true,
+	FooterButtons = {
+		{
+			Id = "Cancel",
+			Title = "Cancel",
+			Variant = "Secondary",
+			Callback = function(Dialog)
+				print("Cancelled")
+			end,
+		},
+		{
+			Id = "Confirm",
+			Title = "Confirm",
+			Variant = "Primary",
+			Callback = function(Dialog)
+				Library:Notify("Confirmed!", 2)
+			end,
+		},
+	}
+})
+```
+
+## Methods
+```lua
+MyDialog:SetTitle("New Title")
+MyDialog:SetDescription("New Description")
+MyDialog:Dismiss()
+MyDialog:SetButtonDisabled("Confirm", true)
+MyDialog:SetButtonOrder("Confirm", 1)
+MyDialog:Resize()
+```
