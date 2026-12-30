@@ -1,19 +1,15 @@
 ---
 title: Groupbox
+description: Container for elements (left or right side).
 ---
 
-## Adding left Groupbox
-```luau
-local LeftGroupbox = Tab:AddLeftGroupbox("Left Groupbox") -- string
+## Creation
+```lua
+local LeftGroupbox = MainTab:AddLeftGroupbox("Left Side")
+local RightGroupbox = MainTab:AddRightGroupbox("Right Side")
 ```
 
-## Adding Right Groupbox
-```luau
-local RightGroupbox = Tab:AddRightGroupbox("Right Groupbox") -- string
-```
----
 ## Methods
-### Resize
-```luau
-LeftGroupbox:Resize()
+```lua
+Groupbox:Resize()
 ```
