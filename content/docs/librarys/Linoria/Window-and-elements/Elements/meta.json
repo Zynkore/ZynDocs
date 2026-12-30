@@ -3,6 +3,7 @@
 	"pages": [
 		"Label",
 		"Toggle",
-		"Button"
+		"Button",
+		"Dependency"
 	]
 }
