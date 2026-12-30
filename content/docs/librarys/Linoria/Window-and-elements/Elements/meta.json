@@ -1,6 +1,8 @@
 {
 	"title": "Elements",
 	"pages": [
-		"Toggle"
+		"Label",
+		"Toggle",
+		"Button"
 	]
 }
