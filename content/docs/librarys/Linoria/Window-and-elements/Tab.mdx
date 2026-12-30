@@ -1,0 +1,45 @@
+---
+title: Tab
+---
+
+## Create tab
+```luau
+local Tab = Window:AddTab("Tab") -- string, not table
+```
+
+## Methods
+### Set name
+```luau
+Tab:SetName("New tab name") -- string
+```
+### Show tab
+```luau
+Tab:ShowTab()
+```
+
+### Hide tab
+```luau
+Tab:HideTab()
+```
+
+### Set layout order
+```luau
+Tab:SetLayoutOrder(1)
+```
+
+### Get sides
+```
+Tab:GetSides() -- returns {Left = ..., Right = ...}
+```
+
+### Updating warning box
+```luau
+MainTab:UpdateWarningBox({
+	Visible = true,
+	Title = "WARNING",
+	Text = "Text here",
+	Bottom = false,
+	IsNormal = false,
+	LockSize = false,
+})
+```
