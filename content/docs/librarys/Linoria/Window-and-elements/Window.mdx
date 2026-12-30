@@ -1,0 +1,33 @@
+---
+title: Window
+---
+
+## Create window
+```luau
+local Window = Library:CreateWindow({
+	Title = "Linoria Example",
+	Center = true,
+	AutoShow = true,
+	TabPadding = 8,
+	MenuFadeTime = 0.2,
+	NotifySide = "Left",
+	ShowCustomCursor = true,
+	UnlockMouseWhileOpen = true
+})
+```
+
+## Methods
+### Set window title
+```luau
+Window:SetWindowTitle("New Title") -- string
+```
+
+### Set background image
+```luau
+Window:SetBackgroundImage("rbxassetid://123456") string
+```
+
+### Open or clone
+```luau
+Window:Toggle(true) -- boolean
+```
