@@ -1,3 +1,35 @@
 ---
 title: Toggle
+description: On/Off switch.
 ---
+
+## Creation
+```luau
+local MyToggle = LeftGroupbox:AddToggle("MyToggle", {
+	Text = "Example Toggle",
+	Default = false,
+	Tooltip = "Description",
+	Risky = false,
+	Callback = function(Value)
+		print(Value)
+	end,
+})
+```
+
+## Properties
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `Text` | string | - | Toggle text |
+| `Default` | boolean | `false` | Initial value |
+| `Tooltip` | string | - | Tooltip text |
+| `Risky` | boolean | `false` | Makes it red |
+| `Callback` | function | - | Called on change |
+
+## Methods
+```luau
+MyToggle:SetValue(true)
+MyToggle:OnChanged(function(Value) end)
+MyToggle:SetVisible(true)
+MyToggle:SetDisabled(false)
+MyToggle:SetText("New Text")
+```
