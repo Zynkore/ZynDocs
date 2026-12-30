@@ -6,3 +6,31 @@ title: Linoria - Loading interface
 local repo = "https://raw.githubusercontent.com/Zynkore/Librarys/refs/heads/main/User/Global/Linoria"
 local Library = loadstring(game:HttpGet(repo .. "/Linoria.luau"))()
 ```
+
+## Methods
+```luau
+Library:SetNotifySide("Left") -- or "Right"
+Library:SetDPIScale(100)
+Library:Toggle()
+Library:Unload()
+Library:OnUnload(function()
+	print("Unloaded")
+end)
+Library:UpdateColorsUsingRegistry()
+```
+
+## Notifications
+```lua
+Library:Notify("Simple message", 3)
+Library:Notify({
+	Title = "Title",
+	Description = "Description",
+	Time = 4,
+})
+```
+
+## Watermark
+```lua
+Library:SetWatermark("Text here")
+Library:SetWatermarkVisibility(true)
+```
