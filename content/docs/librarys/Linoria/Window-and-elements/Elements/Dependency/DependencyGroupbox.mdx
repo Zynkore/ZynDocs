@@ -1,0 +1,23 @@
+---
+title: DependencyGroupbox
+description: Entire groupbox that shows/hides based on conditions.
+---
+
+## Creation
+```lua
+local DepGroup = LeftGroupbox:AddDependencyGroupbox()
+DepGroup:AddLabel("Only visible when condition is true")
+DepGroup:SetupDependencies({
+	{ Toggles.MyToggle, true },
+})
+```
+
+## Methods
+
+```lua
+DepGroup:Update()
+DepGroup:SetupDependencies({
+	{ Toggles.MyToggle, true },
+})
+DepGroup:Resize()
+```
