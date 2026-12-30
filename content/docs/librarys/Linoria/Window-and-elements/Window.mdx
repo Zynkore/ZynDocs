@@ -1,33 +1,41 @@
 ---
 title: Window
+description: Creates the main interface window.
 ---
 
-## Create window
-```luau
+## Creation
+```lua
 local Window = Library:CreateWindow({
-	Title = "Linoria Example",
+	Title = "My Script",
 	Center = true,
 	AutoShow = true,
 	TabPadding = 8,
 	MenuFadeTime = 0.2,
 	NotifySide = "Left",
 	ShowCustomCursor = true,
-	UnlockMouseWhileOpen = true
+	UnlockMouseWhileOpen = true,
+	-- Resizable = true,
+	-- BackgroundImage = "rbxassetid://0",
 })
 ```
 
+## Properties
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `Title` | string | `"No Title"` | Window title |
+| `Center` | boolean | `false` | Centers the window |
+| `AutoShow` | boolean | `false` | Opens automatically |
+| `TabPadding` | number | `1` | Spacing between tabs |
+| `MenuFadeTime` | number | `0.2` | Fade animation time |
+| `NotifySide` | string | `"Left"` | Notification side |
+| `ShowCustomCursor` | boolean | `true` | Custom cursor |
+| `UnlockMouseWhileOpen` | boolean | `true` | Unlocks mouse |
+| `Resizable` | boolean | `false` | Allows resizing |
+| `BackgroundImage` | string | `""` | Background image |
+
 ## Methods
-### Set window title
-```luau
+```lua
 Window:SetWindowTitle("New Title") -- string
-```
-
-### Set background image
-```luau
 Window:SetBackgroundImage("rbxassetid://123456") -- string
-```
-
-### Open or close
-```luau
 Window:Toggle(true) -- boolean
 ```
