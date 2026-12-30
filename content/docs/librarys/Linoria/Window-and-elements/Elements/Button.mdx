@@ -1,0 +1,29 @@
+---
+title: Button
+description: Clickable button.
+---
+
+## Creation
+```lua
+local MyButton = LeftGroupbox:AddButton({
+	Text = "Click Me",
+	DoubleClick = false,
+	Func = function()
+		print("Clicked")
+	end,
+})
+```
+
+## Properties
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `Text` | string | - | Button text |
+| `DoubleClick` | boolean | `false` | Requires double click |
+| `Func` | function | - | Function on click |
+
+## Methods
+```lua
+MyButton:SetText("New Text")
+MyButton:SetVisible(true)
+MyButton:SetDisabled(false)
+```
