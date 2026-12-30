@@ -1,9 +1,10 @@
 {
    "title": "Window and elements",
    "pages": [
-      "Window",
-      "Tab",
-      "Boxes",
-      "Elements"
+	   "Window",
+	   "Tab",
+	   "Dialog",
+	   "Boxes",
+	   "Elements"
    ]
 }
