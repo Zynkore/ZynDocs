@@ -6,6 +6,15 @@
 		"Button",
 		"Slider",
 		"Dropdown",
-		"Dependency"
+		"Input",
+		"ColorPicker",
+		"KeyPicker",
+		"Dependency",
+		"Divider",
+		"Image",
+		"Video",
+		"Viewport",
+		"UIPassThrough",
+		"Blank"
 	]
 }
