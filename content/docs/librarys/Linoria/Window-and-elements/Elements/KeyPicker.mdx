@@ -1,0 +1,39 @@
+---
+title: KeyPicker
+description: Keybind selector.
+---
+
+## Creation
+```luau
+local MyKeyPicker = LeftGroupbox:AddToggle("ToggleWithKey", {
+	Text = "Toggle with Key",
+	Default = false,
+}):AddKeyPicker("MyKeyPicker", {
+	Default = "E",
+	Mode = "Toggle", -- "Toggle" | "Hold" | "Press" | "Always"
+	Text = "Keybind",
+	SyncToggleState = true,
+	Callback = function(Value)
+		print(Value)
+	end,
+})
+```
+
+## Modes
+| Mode | Description |
+|------|-------------|
+| `Toggle` | Toggles on press |
+| `Hold` | Active while held |
+| `Press` | Fires once on press |
+| `Always` | Always active |
+
+## Methods
+```luau
+MyKeyPicker:SetValue({ "E", "Toggle", {} }) -- Key, Mode, Modifiers
+MyKeyPicker:GetState() -- boolean
+MyKeyPicker:OnClick(function(Value) end)
+MyKeyPicker:OnChanged(function(Key, Modifiers) end)
+MyKeyPicker:SetModePickerVisibility(true)
+MyKeyPicker:Display("Text")
+MyKeyPicker:Update()
+```
