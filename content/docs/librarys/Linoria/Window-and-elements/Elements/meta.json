@@ -4,6 +4,7 @@
 		"Label",
 		"Toggle",
 		"Button",
+		"Slider",
 		"Dependency"
 	]
 }
