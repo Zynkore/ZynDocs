@@ -1,0 +1,41 @@
+---
+title: Slider
+description: Numeric value slider.
+---
+
+## Creation
+```lua
+local MySlider = RightGroupbox:AddSlider("MySlider", {
+	Text = "Normal Slider",
+	Default = 50,
+	Min = 0,
+	Max = 100,
+	Rounding = 0,
+	Compact = false,
+	Suffix = "",
+	Callback = function(Value)
+		print(Value)
+	end,
+})
+```
+
+## Properties
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `Text` | string | - | Slider text |
+| `Default` | number | - | Initial value |
+| `Min` | number | - | Minimum value |
+| `Max` | number | - | Maximum value |
+| `Rounding` | number | `0` | Decimal places |
+| `Compact` | boolean | `false` | Compact style |
+| `Suffix` | string | `""` | Text after value |
+| `Callback` | function | - | Called on change |
+
+## Methods
+```lua
+MySlider:SetValue(75)
+MySlider:OnChanged(function(Value) end)
+MySlider:SetVisible(true)
+MySlider:SetDisabled(false)
+MySlider:SetText("New Text")
+```
