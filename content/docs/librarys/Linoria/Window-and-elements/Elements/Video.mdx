@@ -1,0 +1,28 @@
+---
+title: Video
+description: Displays a video.
+---
+
+## Creation
+```luau
+local MyVideo = RightGroupbox:AddVideo("MyVideo", {
+	Video = "",
+	Looped = true,
+	Playing = false,
+	Volume = 0,
+	Height = 150,
+	Visible = true,
+})
+```
+
+## Methods
+```luau
+MyVideo:SetVideo("rbxassetid://123456")
+MyVideo:SetHeight(180)
+MyVideo:SetLooped(true)
+MyVideo:SetVolume(1)
+MyVideo:SetPlaying(true)
+MyVideo:Play()
+MyVideo:Pause()
+MyVideo:SetVisible(true)
+```
