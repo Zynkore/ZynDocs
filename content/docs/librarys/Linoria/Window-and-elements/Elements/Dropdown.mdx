@@ -1,0 +1,53 @@
+---
+title: Dropdown
+description: Selection dropdown.
+---
+
+## Creation
+```luau
+local MyDropdown = RightGroupbox:AddDropdown("MyDropdown", {
+	Values = { "Option A", "Option B", "Option C" },
+	Default = 1,
+	Multi = false,
+	Text = "Single Dropdown",
+	Searchable = false,
+	AllowNull = false,
+	Callback = function(Value)
+		print(Value)
+	end,
+})
+```
+
+## Special Types
+```luau
+-- Player list
+RightGroupbox:AddDropdown("PlayerDropdown", {
+	SpecialType = "Player",
+	ExcludeLocalPlayer = true,
+	Text = "Player List",
+	AllowNull = true,
+})
+
+-- Team list
+RightGroupbox:AddDropdown("TeamDropdown", {
+	SpecialType = "Team",
+	Text = "Team List",
+	AllowNull = true,
+})
+```
+
+## Methods
+```luau
+MyDropdown:SetValue("Option B")
+MyDropdown:SetValues({ "New1", "New2" })
+MyDropdown:AddValues({ "Extra" })
+MyDropdown:SetDisabledValues({ "Option C" })
+MyDropdown:AddDisabledValues({ "Option B" })
+MyDropdown:SetVisible(true)
+MyDropdown:SetDisabled(false)
+MyDropdown:SetText("New Text")
+MyDropdown:OnChanged(function(Value) end)
+MyDropdown:OpenDropdown()
+MyDropdown:CloseDropdown()
+MyDropdown:GetActiveValues()
+```
