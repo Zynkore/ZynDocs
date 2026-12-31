@@ -1,0 +1,26 @@
+---
+title: Blank
+description: Empty vertical space (padding).
+---
+
+## What it is
+`Blank` is an **element** that is invisible and only takes vertical space between other elements.
+
+## Creation
+```luau
+LeftGroupbox:AddBlank(10) -- 10 pixels height
+```
+
+## Example
+```luau
+LeftGroupbox:AddToggle("Toggle1", {
+	Text = "Toggle 1",
+	Default = false,
+})
+
+LeftGroupbox:AddBlank(15)
+LeftGroupbox:AddToggle("Toggle2", {
+	Text = "Toggle 2",
+	Default = false,
+})
+```
