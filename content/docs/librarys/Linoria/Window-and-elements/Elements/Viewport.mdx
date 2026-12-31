@@ -1,0 +1,27 @@
+---
+title: Viewport
+description: 3D viewport for parts/models.
+---
+
+## Creation
+```luau
+local MyViewport = RightGroupbox:AddViewport("MyViewport", {
+	Object = Instance.new("Part"),
+	Clone = true,
+	Camera = Instance.new("Camera"),
+	Interactive = true,
+	AutoFocus = true,
+	Height = 180,
+	Visible = true,
+})
+```
+
+## Methods
+```luau
+MyViewport:SetObject(someInstance, true) -- Object, Clone?
+MyViewport:SetHeight(200)
+MyViewport:Focus()
+MyViewport:SetCamera(newCamera)
+MyViewport:SetInteractive(true)
+MyViewport:SetVisible(true)
+```
