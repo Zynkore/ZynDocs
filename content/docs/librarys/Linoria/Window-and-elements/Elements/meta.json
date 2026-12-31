@@ -5,6 +5,7 @@
 		"Toggle",
 		"Button",
 		"Slider",
+		"Dropdown",
 		"Dependency"
 	]
 }
