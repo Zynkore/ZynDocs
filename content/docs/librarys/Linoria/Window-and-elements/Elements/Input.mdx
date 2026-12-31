@@ -1,0 +1,37 @@
+---
+title: Input
+description: Text input field.
+---
+
+## Creation
+```luau
+local MyInput = RightGroupbox:AddInput("MyInput", {
+	Default = "Hello",
+	Numeric = false,
+	Finished = false,
+	Text = "Text Input",
+	Placeholder = "Placeholder...",
+	Callback = function(Value)
+		print(Value)
+	end
+})
+```
+
+## Properties
+| Property | Type | Default | Description |
+|----------|------|---------|-------------|
+| `Default` | string | - | Initial value |
+| `Numeric` | boolean | `false` | Only numbers |
+| `Finished` | boolean | `false` | Callback only on focus lost |
+| `Text` | string | - | Label text |
+| `Placeholder` | string | - | Placeholder text |
+| `Callback` | function | - | Called on change |
+
+## Methods
+```luau
+MyInput:SetValue("New Value")
+MyInput:OnChanged(function(Value) end)
+MyInput:SetVisible(true)
+MyInput:SetDisabled(false)
+MyInput:SetText("New Text")
+```
