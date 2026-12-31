@@ -1,0 +1,25 @@
+---
+title: ColorPicker
+description: Color selector.
+---
+
+## Creation
+```luau
+local MyColor = LeftGroupbox:AddLabel("Color"):AddColorPicker("MyColor", {
+	Default = Color3.fromRGB(0, 85, 255),
+	Title = "Accent Color",
+	Transparency = 0,
+	Callback = function(Value, Transparency)
+		print(Value, Transparency)
+	end,
+})
+```
+
+## Methods
+```luau
+MyColor:SetValue({ 0.5, 1, 1 }, 0) -- HSV + Transparency
+MyColor:SetValueRGB(Color3.fromRGB(255, 0, 0), 0.2)
+MyColor:OnChanged(function(Value, Transparency) end)
+MyColor:Show()
+MyColor:Hide()
+```
