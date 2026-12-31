@@ -14,7 +14,7 @@
 		"Image",
 		"Video",
 		"Viewport",
-		"UIPassThrough",
+		"UIPassthrough",
 		"Blank"
 	]
 }
