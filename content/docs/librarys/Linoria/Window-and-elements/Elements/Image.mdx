@@ -1,0 +1,27 @@
+---
+title: Image
+description: Displays an image.
+---
+
+## Creation
+```luau
+local MyImage = RightGroupbox:AddImage("MyImage", {
+	Image = "rbxassetid://12977615774",
+	Height = 120,
+	ScaleType = Enum.ScaleType.Fit,
+	Transparency = 0,
+	Visible = true,
+})
+```
+
+## Methods
+```luau
+MyImage:SetImage("rbxassetid://123456")
+MyImage:SetHeight(150)
+MyImage:SetColor(Color3.fromRGB(255, 255, 255))
+MyImage:SetRectOffset(Vector2.new(0, 0))
+MyImage:SetRectSize(Vector2.new(0, 0))
+MyImage:SetScaleType(Enum.ScaleType.Fit)
+MyImage:SetTransparency(0.3)
+MyImage:SetVisible(true)
+```
