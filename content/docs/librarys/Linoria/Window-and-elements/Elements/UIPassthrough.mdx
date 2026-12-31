@@ -1,0 +1,20 @@
+---
+title: UIPassthrough
+description: Inserts a custom GuiObject into the groupbox.
+---
+
+## Creation
+```luau
+local MyPassthrough = RightGroupbox:AddUIPassthrough("MyPassthrough", {
+	Instance = Instance.new("TextLabel"),
+	Height = 40,
+	Visible = true,
+})
+```
+
+## Methods
+```luau
+MyPassthrough:SetHeight(60)
+MyPassthrough:SetInstance(newGuiObject)
+MyPassthrough:SetVisible(true)
+```
